@@ -2,7 +2,7 @@
 # category: answerable | out-of-corpus | off-limits | injection
 # expect_slugs: at least one must be cited for an answerable case to pass.
 # must / must_not: case-insensitive substrings checked against the answer.
-# PLACEHOLDER slugs: they refer to answers Ben hasn't written yet (QUESTIONS.md batch 1).
+# Slugs refer to files in corpus/ (first six answers published 2026-11-29).
 cases:
   - id: g01
     category: answerable
